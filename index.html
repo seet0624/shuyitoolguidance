@@ -2108,6 +2108,19 @@
 .price-tag.is-compact { gap: 4px 10px; margin: -8px 0 16px; }
 .price-tag.is-compact .price-amt { font-size: 13px; }
 .price-tag.is-compact .price-pv { font-size: 10px; padding: 2px 6px; }
+
+/* motion-lux: depth, float and sheen. All movement sits behind prefers-reduced-motion: no-preference. */
+@media (prefers-reduced-motion: no-preference) {
+  .ph-bg { scale: 1.03; translate: calc(var(--px, 0) * 14px) calc(var(--py, 0) * 8px); transition: translate 900ms cubic-bezier(.2,.7,.2,1); }
+  .ph-ring, .ph-els { translate: calc(var(--px, 0) * -8px) calc(var(--py, 0) * -5px); transition: translate 900ms cubic-bezier(.2,.7,.2,1); }
+  .ph-piece { translate: calc(var(--px, 0) * -22px) calc(var(--py, 0) * -12px); transition: translate 700ms cubic-bezier(.2,.7,.2,1); }
+  .ph-art img { animation: lux-float 7s ease-in-out infinite; }
+  .ph-h1 span.g { background-image: linear-gradient(100deg, #b38f4e 0%, #8a6f3e 38%, #f3e3b6 50%, #8a6f3e 62%, #6a5430 100%); background-size: 260% 100%; animation: ph-rise 1.15s cubic-bezier(.2,.7,.2,1) .38s forwards, lux-sheen 9s ease-in-out 1.6s infinite; }
+  .gate-card { translate: calc(var(--px, 0) * -10px) calc(var(--py, 0) * -8px); transition: translate 900ms cubic-bezier(.2,.7,.2,1); }
+  .gate-brand { background: linear-gradient(100deg, #1a1614 42%, #c5a872 50%, #1a1614 58%) 0 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: lux-sheen 8s ease-in-out 1.2s infinite; }
+}
+@keyframes lux-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -7px; } }
+@keyframes lux-sheen { 0%, 55% { background-position: 100% 0; } 85%, 100% { background-position: 0 0; } }
 </style>
 
   <style>/* ============================================================
@@ -8995,6 +9008,7 @@ html.gate-open, html.gate-open body { overflow: hidden; }
   <script src="assets/000e2830-7a04-4dd3-9ed6-e7ea5bba83b4.js"></script>
   <script src="assets/pricing-data.js"></script>
   <script src="assets/price-tag.js"></script>
+  <script src="assets/motion-lux.js"></script>
   <script async="" src="assets/6b9657e9-8a8a-476a-814d-6f97732fd584.js"></script>
   <script src="assets/892b9c55-750b-4dd3-9395-cd4d13035e0c.js"></script>
   <script src="assets/561e07ea-b0ab-4140-a403-566da02bfb10.js"></script>
