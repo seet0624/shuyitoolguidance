@@ -2098,6 +2098,16 @@
   src: url("assets/b85b1383-ce0c-4533-ac0f-db947ecbc5ea.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+
+.price-tag { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin: 0 0 32px; font-family: var(--f-sans); }
+.price-amt { font-size: 20px; letter-spacing: 0.06em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.price-pv { font-size: 11px; letter-spacing: 0.22em; color: var(--gold-deep); border: 1px solid var(--gold-soft); padding: 3px 9px; }
+.price-cur { font: inherit; font-size: 11px; letter-spacing: 0.12em; color: var(--ink-soft); background: transparent; border: 0; border-bottom: 1px solid var(--hairline-strong); padding: 4px 2px; min-height: 32px; cursor: pointer; }
+.price-cur:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.price-note { flex-basis: 100%; font-size: 11px; color: var(--ink-mute); }
+.price-tag.is-compact { gap: 4px 10px; margin: -8px 0 16px; }
+.price-tag.is-compact .price-amt { font-size: 13px; }
+.price-tag.is-compact .price-pv { font-size: 10px; padding: 2px 6px; }
 </style>
 
   <style>/* ============================================================
@@ -8983,6 +8993,8 @@ html.gate-open, html.gate-open body { overflow: hidden; }
   <script src="assets/8688b852-94fe-4adf-8ed9-54db1f13b61e.js"></script>
 
   <script src="assets/000e2830-7a04-4dd3-9ed6-e7ea5bba83b4.js"></script>
+  <script src="assets/pricing-data.js"></script>
+  <script src="assets/price-tag.js"></script>
   <script async="" src="assets/6b9657e9-8a8a-476a-814d-6f97732fd584.js"></script>
   <script src="assets/892b9c55-750b-4dd3-9395-cd4d13035e0c.js"></script>
   <script src="assets/561e07ea-b0ab-4140-a403-566da02bfb10.js"></script>
