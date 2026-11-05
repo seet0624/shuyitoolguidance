@@ -372,7 +372,7 @@ window.PRODUCTS = [
       { src: __R('d_images_w_hy_f_jpg','images/w-hy-f.jpg'), labelEn: 'Gentlemen', labelZh: '男款' },
       { src: __R('d_images_w_hy_m_jpg','images/w-hy-m.jpg'), labelEn: 'Ladies', labelZh: '女款' },
     ],
-    nameEn: 'Harmony Watch', nameZh: '鸿运手表',
+    nameEn: 'Harmony Watch (Male/Female)', nameZh: '鸿运手表',
     materialEn: 'Swiss quartz movement · 316L stainless steel case · Sapphire crystal · Leather strap · Crystal',
     materialZh: '瑞士石英机芯 · 316L 精钢表壳 · 蓝宝石表镜 · 真皮表带 · 水晶',
     proseEn: 'A quiet foundation. Pure form, Swiss-trained heartbeat — for those who keep time honestly.',
@@ -381,7 +381,7 @@ window.PRODUCTS = [
   },
   {
     id: 'ray-zhu-watch', cat: 'watches', image: __R('d_images_w_ray_zhu_jpg','images/w-ray-zhu.jpg'), scene: true, tone: 'platinum', extra: 'M/F',
-    nameEn: 'Ray Zhu Watch', nameZh: '瑞驻手表',
+    nameEn: 'Ray Zhu Watch (Male/Female)', nameZh: '瑞驻手表',
     materialEn: 'Swiss quartz movement · 316L SS case · Watch strap · Sapphire crystal · Crystal',
     materialZh: '瑞士石英机芯 · 316L 精钢表壳 · 表带 · 蓝宝石表镜 · 水晶',
     proseEn: 'Composed, unhurried — a daily companion of the working hour.',
@@ -390,7 +390,7 @@ window.PRODUCTS = [
   },
   {
     id: 'ray-qi-watch', cat: 'watches', image: __R('d_images_w_ray_qi_jpg','images/w-ray-qi.jpg'), scene: true, tone: 'platinum', extra: 'M',
-    nameEn: 'Ray Qi Watch', nameZh: '瑞启手表',
+    nameEn: 'Rui Qi Watch (Male)', nameZh: '瑞启手表',
     materialEn: 'Swiss quartz movement · 316L SS case · Watch strap · Sapphire crystal · Crystal',
     materialZh: '瑞士石英机芯 · 316L 精钢表壳 · 表带 · 蓝宝石表镜 · 水晶',
     proseEn: 'A beginning — the threshold piece worn at the start of new ventures.',
@@ -399,7 +399,7 @@ window.PRODUCTS = [
   },
   {
     id: 'star-watch', cat: 'watches', image: __R('d_images_w_star_jpg','images/w-star.jpg'), scene: true, tone: 'roseGold', extra: 'F',
-    nameEn: 'Star Watch', nameZh: '天星手表',
+    nameEn: 'Tian Xing Watch (Female)', nameZh: '天星手表',
     materialEn: 'Swiss quartz movement · 316L SS 18K rose gold-plated case · Sapphire crystal · Alligator leather strap · Crystal',
     materialZh: '瑞士石英机芯 · 316L 精钢镀 18K 玫瑰金表壳 · 蓝宝石表镜 · 鳄鱼皮表带 · 水晶',
     proseEn: 'Constellated rose-gold — a feminine timepiece of soft, intimate luminance.',
@@ -408,7 +408,7 @@ window.PRODUCTS = [
   },
   {
     id: 'sky-wisdom-watch', cat: 'watches', image: __R('d_images_w_sky_wisdom_jpg','images/w-sky-wisdom.jpg'), scene: true, tone: 'whiteGold', extra: 'M',
-    nameEn: 'Sky Wisdom Watch', nameZh: '天智手表',
+    nameEn: 'Tian Zhi Watch (Male)', nameZh: '天智手表',
     materialEn: 'Swiss quartz movement · 316L SS 18K white gold-plated case · Sapphire crystal · Alligator leather strap · Crystal',
     materialZh: '瑞士石英机芯 · 316L 精钢镀 18K 白金表壳 · 蓝宝石表镜 · 鳄鱼皮表带 · 水晶',
     proseEn: 'Counsel of the heavens. White-gold formality for the considered hand.',
@@ -422,7 +422,7 @@ window.PRODUCTS = [
       { src: __R('d_images_w_ss_m_jpg','images/w-ss-m.jpg'), labelEn: 'Gentlemen', labelZh: '男款' },
       { src: __R('d_images_w_ss_f_jpg','images/w-ss-f.jpg'), labelEn: 'Ladies', labelZh: '女款' },
     ],
-    nameEn: 'Sky Splendor Watch', nameZh: '天威手表',
+    nameEn: 'Tian Wei Watch (Male/Female)', nameZh: '天威手表',
     materialEn: 'Fully automatic mechanical movement · 316L SS case · Sapphire crystal · Tungsten steel bezel · Crystal',
     materialZh: '全自动机械机芯 · 316L 精钢表壳 · 蓝宝石表镜 · 钨钢表圈 · 水晶',
     proseEn: 'Tungsten-bezelled, mechanically alive — for the wearer who commands the room.',
@@ -431,7 +431,7 @@ window.PRODUCTS = [
   },
   {
     id: 'sky-peace-watch-m', cat: 'watches', image: __R('d_images_w_sky_peace_m_jpg','images/w-sky-peace-m.jpg'), scene: true, tone: 'whiteGold', extra: 'M',
-    nameEn: 'Sky Peace Watch (Male)', nameZh: '天祥手表（男款）',
+    nameEn: 'Tian Xiang Watch (Male)', nameZh: '天祥手表（男款）',
     materialEn: 'Swiss ultra-thin quartz movement · 316L SS case plated with 18K white gold · Sapphire crystal · Alligator leather strap · Diamond',
     materialZh: '瑞士超薄石英机芯 · 316L 精钢镀 18K 白金表壳 · 蓝宝石表镜 · 鳄鱼皮表带 · 钻石',
     proseEn: 'Auspicious hours. A diamond-bezelled white-gold case set above an I Ching-inscribed dial — for the man who would carry stillness with him.',
@@ -440,7 +440,7 @@ window.PRODUCTS = [
   },
   {
     id: 'sky-peace-watch-f', cat: 'watches', image: __R('d_images_w_sky_peace_f_jpg','images/w-sky-peace-f.jpg'), scene: true, tone: 'roseGold', extra: 'F',
-    nameEn: 'Sky Peace Watch (Female)', nameZh: '天祥手表（女款）',
+    nameEn: 'Tian Xiang Watch (Female)', nameZh: '天祥手表（女款）',
     materialEn: 'Swiss ultra-thin quartz movement · 316L SS case plated with 18K white gold · Sapphire crystal · Alligator leather strap · Diamond',
     materialZh: '瑞士超薄石英机芯 · 316L 精钢镀 18K 白金表壳 · 蓝宝石表镜 · 鳄鱼皮表带 · 钻石',
     proseEn: 'Rose-gilded auspice. Diamond-set, with the trigrams traced softly across a sunburst dial — quiet and feminine.',
@@ -467,7 +467,7 @@ window.PRODUCTS = [
   },
   {
     id: 'tian-sheng-watch', cat: 'watches', image: __R('d_images_w_tian_sheng_jpg','images/w-tian-sheng.jpg'), scene: true, tone: 'yellowGold', extra: 'M/F',
-    nameEn: 'Tian Sheng Watch', nameZh: '天升手表',
+    nameEn: 'Tian Sheng Watch (Male/Female)', nameZh: '天升手表',
     materialEn: 'Fully automatic mechanical · Natural diamond · 316L case 18K gold plated · Sapphire glass · 316L bracelet 18K gold butterfly clasp',
     materialZh: '全自动机械机芯 · 天然钻石 · 316L 表壳电镀 18K 黄金 · 蓝宝石玻璃 · 316L 实芯钢带蝴蝶扣电镀 18K 黄金',
     proseEn: 'The ascending hour — diamonds set into yellow-gold, mechanically rising.',
@@ -476,7 +476,7 @@ window.PRODUCTS = [
   },
   {
     id: 'tian-jin-watch', cat: 'watches', image: __R('d_images_w_tian_jin_jpg','images/w-tian-jin.jpg'), scene: true, tone: 'roseGold', extra: 'M/F',
-    nameEn: 'Tian Jin Watch', nameZh: '天晋手表',
+    nameEn: 'Tian Jin Watch (Male/Female)', nameZh: '天晋手表',
     materialEn: 'Fully automatic mechanical · Diamond-set · 316L SS 18K rose gold plating · Sapphire glass · Genuine leather strap',
     materialZh: '全自动机械机芯 · 镶嵌钻石 · 316L 钢壳电镀 18K 玫瑰金 · 蓝宝石玻璃 · 头层真皮表带',
     proseEn: 'Advancement made tangible — rose-gold and diamond, ever-rising.',
@@ -485,7 +485,7 @@ window.PRODUCTS = [
   },
   {
     id: 'tian-run-watch', cat: 'watches', image: __R('d_images_w_tian_run_jpg','images/w-tian-run.jpg'), scene: true, tone: 'yellowGold', extra: 'M/F',
-    nameEn: 'Tian Run Watch', nameZh: '天润手表',
+    nameEn: 'Tian Run Watch (Male/Female)', nameZh: '天润手表',
     materialEn: 'Swiss quartz movement · SS 18K gold-plated case & strap · Diamond · Rainbow gemstone bezel · Sapphire crystal',
     materialZh: '瑞士进口机芯 · 精钢表壳 18K 镀金 · 钻石 · 宝石彩虹圈口 · 精钢表带 18K 镀金 · 蓝宝石镜面',
     proseEn: 'Rainbowed bezel — a spectrum of gemstones held in gold, like dew along the wrist.',
@@ -494,7 +494,7 @@ window.PRODUCTS = [
   },
   {
     id: 'tian-yi-watch', cat: 'watches', image: __R('d_images_w_tian_yi_jpg','images/w-tian-yi.jpg'), scene: true, tone: 'whiteGold', extra: 'M/F',
-    nameEn: 'Tianyi Watch', nameZh: '天益手表',
+    nameEn: 'Tian Yi Watch (Male/Female)', nameZh: '天益手表',
     materialEn: 'Swiss imported movement · 316L SS 18K platinum plated case · Sapphire crystal · Cowhide strap · Diamond',
     materialZh: '瑞士进口机芯 · 316L 精钢镀 18K 白金表壳 · 蓝宝石表镜 · 牛皮表带 · 钻石',
     proseEn: 'Beneficence rendered in white-gold and quiet diamond.',
@@ -503,7 +503,7 @@ window.PRODUCTS = [
   },
   {
     id: 'tian-zun-watch', cat: 'watches', image: __R('d_images_w_tian_zun_jpg','images/w-tian-zun.jpg'), scene: true, tone: 'whiteGold', extra: 'M/F',
-    nameEn: 'Tian Zun Watch', nameZh: '天尊手表',
+    nameEn: 'Tian Zun Watch (Male/Female)', nameZh: '天尊手表',
     materialEn: 'Swiss imported movement · 18K platinum case and strap · Sapphire crystal · Diamond',
     materialZh: '瑞士进口机芯 · 18K 白金表壳和表带 · 蓝宝石表镜 · 钻石',
     proseEn: 'Solid platinum throughout — the venerable hour, undiluted.',
@@ -548,7 +548,7 @@ window.PRODUCTS = [
   },
   {
     id: 'tian-heng-watch', cat: 'watches', image: __R('d_images_w_tian_heng_jpg','images/w-tian-heng.jpg'), scene: true, tone: 'whiteGold', extra: 'M/F',
-    nameEn: 'Tian Heng Watch', nameZh: '天恒手表',
+    nameEn: 'Tian Heng Watch (Male/Female)', nameZh: '天恒手表',
     materialEn: 'Fully automatic mechanical · 316L SS plated 18K white gold case · See-through case-back · Sapphire crystal · Natural mother-of-pearl dial · Alligator leather strap · Diamonds',
     materialZh: '全自动机械机芯 · 316 不锈钢镀 18K 白金壳，透视锁底 · 蓝宝石表镜 · 天然珍珠贝母字面 · 鳄鱼皮表带 · 钻石',
     proseEn: 'The constant hour — mother-of-pearl dial above an open mechanical heart.',
@@ -557,7 +557,7 @@ window.PRODUCTS = [
   },
   {
     id: 'tian-ze-watch', cat: 'watches', image: __R('d_images_w_tian_ze_jpg','images/w-tian-ze.jpg'), scene: true, tone: 'whiteGold', extra: 'M/F',
-    nameEn: 'Tian Ze Watch', nameZh: '天泽手表',
+    nameEn: 'Tian Ze Watch (Male/Female)', nameZh: '天泽手表',
     materialEn: 'Mechanical movement · Natural crystal · Case and strap 904 stainless steel · Natural diamonds',
     materialZh: '全自动机械机芯 · 天然水晶 · 表壳表带 904 精钢 · 天然钻石',
     proseEn: 'A surface like still water — natural crystal set into 904L steel.',
@@ -627,7 +627,7 @@ window.PRODUCTS = [
   },
   {
     id: 'jiu-he', cat: 'fengshui', image: __R('d_images_f_jiu_he_jpg','images/f-jiu-he.jpg'), scene: true, tone: 'tin',
-    nameEn: 'Nine Harmony Balance', nameZh: '九合平衡牌',
+    nameEn: '9 Harmony Balance Board', nameZh: '九合平衡牌',
     materialEn: 'Tin alloy with 18K gold plating',
     materialZh: '锡合金 · 装饰 18K 镀金',
     proseEn: 'Nine in harmony — set against the main door’s axis, lifting the room’s energy.',
@@ -658,7 +658,7 @@ window.PRODUCTS = [
   // ======== OTHERS ========
   {
     id: 'perfectly-justifiable-named', cat: 'others', image: __R('d_images_o_pjn_v2_jpg','images/o-pjn-v2.jpg'), scene: true, tone: 'yellowGold',
-    nameEn: 'Perfectly Justifiable Named', nameZh: '名正言顺',
+    nameEn: 'Personalized Name Justification', nameZh: '名正言顺',
     materialEn: 'Bespoke naming register — gold-leaf cover, archival paper · individually commissioned',
     materialZh: '量身定制名册 — 金箔封面 · 内页档案级宣纸 · 一人一册',
     proseEn: 'A name is the first appointment a life keeps with itself. When a name no longer fits — when the five elements have shifted, when fortune asks for a different syllable — the maison composes a new one and bestows the register upon which that name is brought to life. The practice is not a flourish. It is a forty-nine-day vow, written by hand, in private silence, until the new self answers when called.',
@@ -762,7 +762,7 @@ window.PRODUCTS = [
   },
   {
     id: 'fortune-ring', cat: 'rings', image: __R('d_images_r_fortune_ring_jpg','images/r-fortune-ring.jpg'), scene: true, tone: 'whiteGold',
-    nameEn: 'Fortune Ring', nameZh: '福运戒指',
+    nameEn: 'Fortune Ring (Male/Female)', nameZh: '福运戒指',
     materialEn: '14K white gold · Gemstone · Zircon',
     materialZh: '14K 白金 · 宝石 · 锆石',
     proseEn: 'A small good fortune kept along the finger.',
@@ -771,7 +771,7 @@ window.PRODUCTS = [
   },
   {
     id: 'crown-ring', cat: 'rings', image: __R('d_images_r_crown_ring_jpg','images/r-crown-ring.jpg'), scene: true, tone: 'whiteGold',
-    nameEn: 'Crown Ring', nameZh: '皇冠戒指',
+    nameEn: 'Crown Ring (Male/Female)', nameZh: '皇冠戒指',
     materialEn: '18K white gold · Diamond · Gemstone · Zircon',
     materialZh: '18K 白金 · 钻石 · 宝石 · 锆石',
     proseEn: 'Sovereign — the silhouette of a coronet, diamond-set.',
@@ -789,7 +789,7 @@ window.PRODUCTS = [
   },
   {
     id: 'wish-ring', cat: 'rings', image: __R('d_images_r_wish_ring_jpg','images/r-wish-ring.jpg'), scene: true, tone: 'whiteGold',
-    nameEn: 'Wish Ring', nameZh: '心愿戒指',
+    nameEn: 'Wish Ring (Male/Female)', nameZh: '心愿戒指',
     materialEn: '18K white gold · 1.0ct centre diamond · Diamonds · Zircon',
     materialZh: '18K 白金 · 主石 1 克拉钻石 · 钻石 · 锆石',
     proseEn: 'A wish, articulated. One carat held above a white-gold band.',
@@ -812,7 +812,7 @@ window.PRODUCTS = [
       { src: __R('d_images_r_kt_m_jpg','images/r-kt-m.jpg'), labelEn: 'Gentlemen', labelZh: '男款' },
       { src: __R('d_images_r_kt_f_jpg','images/r-kt-f.jpg'), labelEn: 'Ladies', labelZh: '女款' },
     ],
-    nameEn: 'Kai Tai Ring', nameZh: '开泰戒指',
+    nameEn: 'Kai Tai Ring (Male/Female)', nameZh: '开泰戒指',
     materialEn: '18K white gold · 2.0ct natural diamond centre · Natural diamond & numbered gemstone accents',
     materialZh: '18K 白金 · 主石 2 克拉天然钻石 · 副石天然钻石与数字宝石',
     proseEn: 'Two carats of arriving fortune — the peak piece of the ring collection.',
@@ -868,7 +868,7 @@ window.PRODUCTS = [
   },
   {
     id: 'kai-yuan-pendant', cat: 'pendants', image: __R('d_images_pend_kaiyuan_jpg','images/pend-kaiyuan.jpg'), scene: true, tone: 'yellowGold',
-    nameEn: 'Kai Yuan Pendant', nameZh: '开元吊坠',
+    nameEn: 'Kai Yuan Noble Pendant', nameZh: '开元吊坠',
     materialEn: '18K gold · Gemstone · White sapphire',
     materialZh: '18K 黄金 · 宝石 · 白蓝宝',
     proseEn: 'A new origin — white sapphire centred in solid gold.',
@@ -877,7 +877,7 @@ window.PRODUCTS = [
   },
   {
     id: 'kai-he-wg-pendant', cat: 'pendants', image: __R('d_images_pend_kaihe_plat_jpg','images/pend-kaihe-plat.jpg'), scene: true, tone: 'whiteGold',
-    nameEn: 'Kai He White-Gold Pendant', nameZh: '开合白金吊坠',
+    nameEn: 'Kai He WG Pendant', nameZh: '开合白金吊坠',
     materialEn: '18K platinum · Natural diamond · Natural gemstones',
     materialZh: '18K 白金 · 天然钻石 · 天然宝石',
     proseEn: 'Opening and folding — natural stones suspended in white-gold.',
@@ -886,7 +886,7 @@ window.PRODUCTS = [
   },
   {
     id: 'kai-he-yg-pendant', cat: 'pendants', image: __R('d_images_pend_kaihe_gold_jpg','images/pend-kaihe-gold.jpg'), scene: true, tone: 'yellowGold',
-    nameEn: 'Kai He Yellow-Gold Pendant', nameZh: '开合黄金吊坠',
+    nameEn: 'Kai He YG Pendant', nameZh: '开合黄金吊坠',
     materialEn: '18K gold · Natural diamond · Natural gemstones',
     materialZh: '18K 黄金 · 天然钻石 · 天然宝石',
     proseEn: 'Opening and folding — the warmth of yellow-gold around natural stones.',
