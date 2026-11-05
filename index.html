@@ -2108,10 +2108,14 @@
 .price-cur:focus-visible, .price-opt:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .price-menu { position: absolute; z-index: 20; top: calc(100% + 10px); left: 0; width: min(420px, calc(100vw - 32px)); max-height: 60vh; overflow: auto; box-sizing: border-box; padding: 18px 18px 6px; background: var(--paper); border: 1px solid var(--hairline); box-shadow: 0 24px 60px -30px rgba(60,45,25,.45); animation: price-in 220ms ease-out; }
 .price-menu-h { font-size: 10px; letter-spacing: 0.3em; color: var(--ink-mute); margin: 2px 0 10px; }
-.price-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; margin-bottom: 14px; }
-.price-opt { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-height: 44px; padding: 8px 10px; background: none; border: 1px solid transparent; text-align: left; cursor: pointer; color: var(--ink); font-family: var(--f-sans); }
-.price-opt b { font-weight: 500; font-size: 12px; letter-spacing: 0.14em; }
-.price-opt span { font-family: var(--f-zh); font-size: 11px; color: var(--ink-mute); }
+.price-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; margin-bottom: 14px; }
+.price-opt { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 8px 10px; background: none; border: 1px solid transparent; text-align: left; cursor: pointer; color: var(--ink); font-family: var(--f-sans); }
+.price-opt-t { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.price-opt-t span { font-family: var(--f-zh); font-size: 14px; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.price-opt-t b { font-weight: 500; font-size: 10.5px; letter-spacing: 0.18em; color: var(--ink-mute); }
+.price-flag { flex: none; width: 24px; height: 18px; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px var(--hairline); }
+.price-flag.is-blank { display: inline-block; background: radial-gradient(circle at 50% 50%, var(--gold-soft) 0 3px, transparent 3.5px), var(--cream); }
+.price-cur .price-flag { width: 18px; height: 13.5px; }
 .price-opt:hover { background: rgba(169,138,82,.08); }
 .price-opt.is-on { border-color: var(--gold-soft); background: rgba(169,138,82,.12); }
 @keyframes price-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
