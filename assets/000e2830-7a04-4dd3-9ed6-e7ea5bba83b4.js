@@ -575,9 +575,9 @@ window.PRODUCTS = [
   },
   {
     id: 'tian-gui-watch', cat: 'watches', image: 'assets/w-tian-gui.webp', scene: true, tone: 'whiteGold',
-    nameEn: 'Tian Gui Watch', nameZh: '天贵手表',
-    materialEn: 'Mechanical movement',
-    materialZh: '机械机芯',
+    nameEn: 'Tian Gui Watch', nameZh: '天贵手表', movement: 'mechanical',
+    materialEn: '',
+    materialZh: '',
     proseEn: 'Noble hours, kept by a mechanical heart.',
     proseZh: '天贵之时，机芯为心。',
     activation: ACT_WATCH_MECH, hints: ACT_WATCH_HINTS,

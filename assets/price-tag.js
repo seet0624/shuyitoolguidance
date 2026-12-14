@@ -77,10 +77,11 @@
     if (!info) return null;
     var amt = info.price[cur];
     var note = info.note && info.note[cur];
+    var priced = Object.keys(info.price).length > 0; // a PV-only piece shows no amount and no picker
     return el('div', { className: 'price-tag' + (props.compact ? ' is-compact' : '') },
-      el('span', { className: 'price-amt' }, amt == null ? cur + ' —' : cur + ' ' + num(amt)),
+      priced ? el('span', { className: 'price-amt' }, amt == null ? cur + ' —' : cur + ' ' + num(amt)) : null,
       el('span', { className: 'price-pv' }, num(info.pv) + ' PV'),
-      props.compact ? null : el(Picker, { cur: cur }),
+      props.compact || !priced ? null : el(Picker, { cur: cur }),
       note && !props.compact ? el('span', { className: 'price-note' }, note) : null);
   };
 })();
