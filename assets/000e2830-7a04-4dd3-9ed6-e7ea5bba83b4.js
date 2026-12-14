@@ -573,6 +573,15 @@ window.PRODUCTS = [
     proseZh: '白金为体，解忧之器。',
     activation: ACT_WATCH_MECH, hints: ACT_WATCH_HINTS,
   },
+  {
+    id: 'tian-gui-watch', cat: 'watches', image: 'assets/w-tian-gui.webp', scene: true, tone: 'whiteGold',
+    nameEn: 'Tian Gui Watch', nameZh: '天贵手表',
+    materialEn: 'Mechanical movement',
+    materialZh: '机械机芯',
+    proseEn: 'Noble hours, kept by a mechanical heart.',
+    proseZh: '天贵之时，机芯为心。',
+    activation: ACT_WATCH_MECH, hints: ACT_WATCH_HINTS,
+  },
 
   // ======== FENG SHUI BOARDS ========
   {

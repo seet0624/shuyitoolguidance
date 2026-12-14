@@ -26,6 +26,7 @@ window.MS_DICT = {
   'Tian Heng Watch (Male/Female)': 'Jam Tangan Tian Heng (Lelaki/Wanita)',
   'Tian Ze Watch (Male/Female)': 'Jam Tangan Tian Ze (Lelaki/Wanita)',
   'Tian Jie Watch': 'Jam Tangan Tian Jie',
+  'Tian Gui Watch': 'Jam Tangan Tian Gui',
   'Tian Xiang Watch (Male)': 'Jam Tangan Tian Xiang (Lelaki)',
   'Tian Xiang Watch (Female)': 'Jam Tangan Tian Xiang (Wanita)',
   '165 Balance Board': 'Papan Keseimbangan 165',

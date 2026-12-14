@@ -8900,6 +8900,13 @@ html.gate-open, html.gate-open body { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .gate-card { animation: none; } .gate.is-busy .gate-card { animation: none; opacity: 0; } .gate, .gate-welcome { transition: none; } }
 .footer-logout { background: none; border: 0; padding: 0 0 0 14px; min-height: 32px; font: inherit; color: inherit; letter-spacing: inherit; cursor: pointer; opacity: .8; }
 .footer-logout:hover { opacity: 1; color: #7a6233; }
+
+/* Rotating dials: turn the whole <svg> as one composited layer instead of re-rasterising its groups every frame. */
+.fbg-pan > svg { animation: fbg-rot 95s linear infinite; }
+.footer-pan svg { animation: footer-pan-rot 120s linear infinite; }
+.fbg-spin, .fbg-spin-r, .footer-pan-spin { animation: none; }
+@media (prefers-reduced-motion: reduce) { .fbg-pan > svg, .footer-pan svg { animation: none; } }
+.is-offscreen, .is-offscreen *, .is-offscreen::before, .is-offscreen::after, .is-offscreen *::before, .is-offscreen *::after { animation-play-state: paused !important; }
 </style>
   
   
@@ -9011,6 +9018,7 @@ html.gate-open, html.gate-open body { overflow: hidden; }
   <script src="assets/000e2830-7a04-4dd3-9ed6-e7ea5bba83b4.js"></script>
   <script src="assets/pricing-data.js"></script>
   <script src="assets/price-tag.js"></script>
+  <script src="assets/offscreen-pause.js"></script>
   <script async="" src="assets/6b9657e9-8a8a-476a-814d-6f97732fd584.js"></script>
   <script src="assets/892b9c55-750b-4dd3-9395-cd4d13035e0c.js"></script>
   <script src="assets/561e07ea-b0ab-4140-a403-566da02bfb10.js"></script>
