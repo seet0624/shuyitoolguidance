@@ -771,6 +771,11 @@ window.PRODUCTS = [
   },
   {
     id: 'fortune-ring', cat: 'rings', image: __R('d_images_r_fortune_ring_jpg','images/r-fortune-ring.jpg'), scene: true, tone: 'whiteGold',
+    images: [
+      { src: 'assets/r-fortune-pair.webp', labelEn: 'Pair', labelZh: '男女款' },
+      { src: __R('d_images_r_fortune_ring_jpg','images/r-fortune-ring.jpg'), labelEn: 'Gentlemen', labelZh: '男款' },
+      { src: 'assets/r-fortune-f.webp', labelEn: 'Ladies', labelZh: '女款' },
+    ],
     nameEn: 'Fortune Ring (Male/Female)', nameZh: '福运戒指',
     materialEn: '14K white gold · Gemstone · Zircon',
     materialZh: '14K 白金 · 宝石 · 锆石',
