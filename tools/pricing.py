@@ -19,7 +19,7 @@ MODELS = {
     'board-165': 'F0001', 'board-57': 'F0002', 'board-96': 'F0003', 'board-63': 'F0005',
     'jiu-he': 'F0006', 'dragon-board': 'F0004',
     'perfectly-justifiable-named': 'M0001',
-    'wisdom-ring': 'R0001', 'kai-heng-ring': 'R0002', 'kai-yu-ring': 'R0004', 'kai-qian-ring': 'R0005',
+    'wisdom-ring': 'R0001', 'kai-heng-ring': 'R0002', 'bliss-ring': 'R0003', 'kai-yu-ring': 'R0004', 'kai-qian-ring': 'R0005',
     'fortune-ring': 'R0006', 'crown-ring': 'R0007', 'kai-yi-ring': 'R0008', 'wish-ring': 'R0009',
     'kai-feng-ring': 'R0011', 'kai-tai-ring': 'R0012',
     'qian-kun-pendant': 'P0001', 'zodiac-pendant': 'P0002', 'lucky-noble-pendant': 'P0003',

@@ -39,6 +39,7 @@ window.MS_DICT = {
   'Perfectly Justifiable Named': 'Buku Penamaan',
   'Wisdom Ring': 'Cincin Kebijaksanaan',
   'Kai Heng Ring': 'Cincin Kai Heng',
+  'Bliss Ring': 'Cincin Bahagia',
   'Kai Yu Ring': 'Cincin Kai Yu',
   'Kai Qian Ring': 'Cincin Kai Qian',
   'Fortune Ring (Male/Female)': 'Cincin Tuah (Lelaki/Wanita)',
