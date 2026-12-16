@@ -752,6 +752,14 @@ window.PRODUCTS = [
     activation: ACT_RING,
   },
   {
+    id: 'bliss-ring', cat: 'rings', image: 'assets/r-bliss.webp', scene: true, tone: 'whiteGold',
+    nameEn: 'Bliss Ring', nameZh: '幸福戒指',
+    materialEn: '', materialZh: '',
+    proseEn: 'Happiness, set in stone and worn every day.',
+    proseZh: '幸福为环，日日相伴。',
+    activation: ACT_RING,
+  },
+  {
     id: 'kai-yu-ring', cat: 'rings', image: __R('d_images_r_kai_yu_ring_jpg','images/r-kai-yu-ring.jpg'), scene: true, tone: 'whiteGold',
     nameEn: 'Kai Yu Ring', nameZh: '开豫戒指',
     materialEn: '18K white gold · Diamonds · Zircon',
