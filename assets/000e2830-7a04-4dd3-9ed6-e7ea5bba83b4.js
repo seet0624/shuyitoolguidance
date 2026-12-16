@@ -575,9 +575,9 @@ window.PRODUCTS = [
   },
   {
     id: 'tian-gui-watch', cat: 'watches', image: 'assets/w-tian-gui.webp', scene: true, tone: 'whiteGold',
-    nameEn: 'Tian Gui Watch', nameZh: '天贵手表',
-    materialEn: 'Mechanical movement',
-    materialZh: '机械机芯',
+    nameEn: 'Tian Gui Watch', nameZh: '天贵手表', movement: 'mechanical',
+    materialEn: '',
+    materialZh: '',
     proseEn: 'Noble hours, kept by a mechanical heart.',
     proseZh: '天贵之时，机芯为心。',
     activation: ACT_WATCH_MECH, hints: ACT_WATCH_HINTS,
@@ -771,6 +771,11 @@ window.PRODUCTS = [
   },
   {
     id: 'fortune-ring', cat: 'rings', image: __R('d_images_r_fortune_ring_jpg','images/r-fortune-ring.jpg'), scene: true, tone: 'whiteGold',
+    images: [
+      { src: 'assets/r-fortune-pair.webp', labelEn: 'Pair', labelZh: '男女款' },
+      { src: __R('d_images_r_fortune_ring_jpg','images/r-fortune-ring.jpg'), labelEn: 'Gentlemen', labelZh: '男款' },
+      { src: 'assets/r-fortune-f.webp', labelEn: 'Ladies', labelZh: '女款' },
+    ],
     nameEn: 'Fortune Ring (Male/Female)', nameZh: '福运戒指',
     materialEn: '14K white gold · Gemstone · Zircon',
     materialZh: '14K 白金 · 宝石 · 锆石',
