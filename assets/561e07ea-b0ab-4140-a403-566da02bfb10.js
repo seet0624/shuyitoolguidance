@@ -107,8 +107,8 @@ window.MS_DICT = {
     'Mekanikal automatik penuh · Berlian asli · Sarung 316L bersaduran emas 18K · Kaca nilam · Gelang 316L dengan kancing rama-rama bersaduran emas 18K',
   'Fully automatic mechanical · Diamond-set · 316L SS 18K rose gold plating · Sapphire glass · Genuine leather strap':
     'Mekanikal automatik penuh · Bertatahkan berlian · Keluli 316L bersaduran emas mawar 18K · Kaca nilam · Tali kulit tulen',
-  'Swiss quartz movement · SS 18K gold-plated case & strap · Diamond · Rainbow gemstone bezel · Sapphire crystal':
-    'Pergerakan kuarza Switzerland · Sarung & tali keluli bersaduran emas 18K · Berlian · Bezel batu permata pelangi · Kristal nilam',
+  'Swiss imported movement · SS 18K gold-plated case & strap · Diamond · Rainbow gemstone bezel · Sapphire crystal':
+    'Pergerakan import Switzerland · Sarung & tali keluli bersaduran emas 18K · Berlian · Bezel batu permata pelangi · Kristal nilam',
   'Swiss imported movement · 316L SS 18K platinum plated case · Sapphire crystal · Cowhide strap · Diamond':
     'Pergerakan import Switzerland · Sarung keluli 316L bersaduran platinum 18K · Kristal nilam · Tali kulit lembu · Berlian',
   'Swiss imported movement · 18K platinum case and strap · Sapphire crystal · Diamond':
