@@ -68,6 +68,7 @@ window.MS_DICT = {
   '18K white gold · Diamonds · Zircon': 'Emas putih 18K · Berlian · Zirkon',
   '18K gold · Gemstones · Diamonds': 'Emas 18K · Batu permata · Berlian',
   '14K white gold · Gemstone · Zircon': 'Emas putih 14K · Batu permata · Zirkon',
+  '18K white gold · Gemstone · Zircon': 'Emas putih 18K · Batu permata · Zirkon',
   '18K white gold · Diamond · Gemstone · Zircon': 'Emas putih 18K · Berlian · Batu permata · Zirkon',
   '18K white gold · 0.5ct centre diamond · Diamonds · Zircon': 'Emas putih 18K · Berlian pusat 0.5 karat · Berlian · Zirkon',
   '18K white gold · 1.0ct centre diamond · Diamonds · Zircon': 'Emas putih 18K · Berlian pusat 1 karat · Berlian · Zirkon',
