@@ -758,7 +758,8 @@ window.PRODUCTS = [
   {
     id: 'bliss-ring', cat: 'rings', image: 'assets/r-bliss.webp', scene: true, tone: 'whiteGold',
     nameEn: 'Bliss Ring', nameZh: '幸福戒指',
-    materialEn: '', materialZh: '',
+    materialEn: '18K white gold · Gemstone · Zircon',
+    materialZh: '18K 白金 · 宝石 · 锆石',
     proseEn: 'Happiness, set in stone and worn every day.',
     proseZh: '幸福为环，日日相伴。',
     activation: ACT_RING,
