@@ -24,7 +24,7 @@ MODELS = {
     'kai-feng-ring': 'R0011', 'kai-tai-ring': 'R0012',
     'qian-kun-pendant': 'P0001', 'zodiac-pendant': 'P0002', 'lucky-noble-pendant': 'P0003',
     'kai-cui-pendant': 'P0004', 'kai-jian-pendant': 'P0005', 'kai-yuan-pendant': 'P0006',
-    'kai-he-wg-pendant': 'P0007', 'kai-he-yg-pendant': 'P0008', 'kai-meng-pendant': 'P0009',
+    'kai-he-wg-pendant': 'P0007', 'kai-he-yg-pendant': 'P0008', 'kai-meng-pendant': 'P0009', 'kai-fu-pendant': 'P0010',
     'tong-ren-earring': 'E0001', 'tong-you-earring': 'E0002',
 }
 
@@ -34,6 +34,11 @@ def build(path):
     head = [str(h or '') for h in rows[0]]
     pv_col = next(i for i, h in enumerate(head) if h.startswith('PV'))
     cur_cols = [(i, re.search(r'\(?([A-Z]{3})\)', h).group(1)) for i, h in enumerate(head) if 'PRODUCT PRICE' in h]
+    # Since 2027 the Africa column is in USD too: one USD entry covers both, as long as the amounts agree.
+    usd = [i for i, c in cur_cols if c == 'USD']
+    for r in rows[1:]:
+        assert not r[2] or all(r[i] == r[usd[0]] for i in usd), f'{r[2]}: the USD columns differ'
+    cur_cols = [(i, c) for i, c in cur_cols if i not in usd[1:]]
     by_model = {str(r[2]).strip(): r for r in rows[1:] if r[2]}
     out = {}
     for pid, model in MODELS.items():
@@ -57,10 +62,12 @@ def build(path):
     for i, c in cur_cols:
         m = re.search(r'（(.+?)）', head[i])
         names[c] = m.group(1) if m else c
+    if len(usd) > 1:
+        names['USD'] = '美国 / 非洲 54 国'
     return [c for _, c in cur_cols], names, out
 
 
-# Pieces not in the price list's main sheet, given by hand: PV only, no price.
+# Pieces not in the price list's main sheet yet, given by hand.
 EXTRA = {'tian-gui-watch': {'pv': 10000, 'price': {}}}
 
 

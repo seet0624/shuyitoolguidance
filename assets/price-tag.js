@@ -6,9 +6,9 @@
   // Flag file (assets/flags, flag-icons, MIT) per currency. TWD has none on purpose: it shows a neutral mark.
   var FLAG = { USD: 'us', MYR: 'my', SGD: 'sg', CNY: 'cn', VND: 'vn', HKD: 'hk', IDR: 'id', BND: 'bn', AUD: 'au', KHR: 'kh',
     PHP: 'ph', THB: 'th', MMK: 'mm', CAD: 'ca', EUR: 'eu', KRW: 'kr', GBP: 'gb', NPR: 'np', NZD: 'nz', AED: 'ae', INR: 'in',
-    MXN: 'mx', JPY: 'jp', SEK: 'se', XOF: 'ci', BTN: 'bt', BAM: 'ba', ILS: 'il', CHF: 'ch', SAR: 'sa' };
+    MXN: 'mx', JPY: 'jp', SEK: 'se', BTN: 'bt', BAM: 'ba', ILS: 'il', CHF: 'ch', SAR: 'sa' };
   // The price list's long header names, shortened for display.
-  var SHORT = { AED: '阿联酋', BTN: '不丹', XOF: '科特迪瓦' };
+  var SHORT = { AED: '阿联酋', BTN: '不丹' };
   var listeners = [];
   function stored() {
     try {
