@@ -6,6 +6,12 @@ window.PRICING = {
   "pv": 10000,
   "price": {}
  },
+ "kai-fu-pendant": {
+  "pv": 740,
+  "price": {
+   "MYR": 7110
+  }
+ },
  "energy-boost-bracelet": {
   "model": "B0001",
   "pv": 145,

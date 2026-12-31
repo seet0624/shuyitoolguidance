@@ -75,11 +75,13 @@
     var cur = useCurrency();
     var info = window.PRICING && window.PRICING[props.product.id];
     if (!info) return null;
-    var amt = info.price[cur];
+    var amt = info.price[cur], shown = cur;
     var note = info.note && info.note[cur];
+    // A new piece may launch with the MYR price only: show that rather than a dash.
+    if (amt == null && info.price.MYR != null) { amt = info.price.MYR; shown = 'MYR'; note = cur + ' 价格待公布 · ' + cur + ' price to be announced'; }
     var priced = Object.keys(info.price).length > 0; // a PV-only piece shows no amount and no picker
     return el('div', { className: 'price-tag' + (props.compact ? ' is-compact' : '') },
-      priced ? el('span', { className: 'price-amt' }, amt == null ? cur + ' —' : cur + ' ' + num(amt)) : null,
+      priced ? el('span', { className: 'price-amt' }, amt == null ? cur + ' —' : shown + ' ' + num(amt)) : null,
       el('span', { className: 'price-pv' }, num(info.pv) + ' PV'),
       props.compact || !priced ? null : el(Picker, { cur: cur }),
       note && !props.compact ? el('span', { className: 'price-note' }, note) : null);

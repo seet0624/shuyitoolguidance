@@ -60,8 +60,9 @@ def build(path):
     return [c for _, c in cur_cols], names, out
 
 
-# Pieces not in the price list's main sheet, given by hand: PV only, no price.
-EXTRA = {'tian-gui-watch': {'pv': 10000, 'price': {}}}
+# Pieces not in the price list's main sheet yet, given by hand.
+# kai-fu-pendant: launched 2027-01-01 with the MYR price only; move it to MODELS once the price list has it.
+EXTRA = {'tian-gui-watch': {'pv': 10000, 'price': {}}, 'kai-fu-pendant': {'pv': 740, 'price': {'MYR': 7110}}}
 
 
 if __name__ == '__main__':
