@@ -859,7 +859,7 @@ window.zh = function (lang, zhStr) {
     if (window.OpenCC && window.OpenCC.Converter) {
       try {
         const conv = window.OpenCC.Converter({ from: 'cn', to: 'tw' });
-        window.__s2t = (s) => { try { return conv(s); } catch { return s; } };
+        window.__s2t = (s) => { try { return conv(s).replace(/一陽來複/g, '一陽來復'); } catch { return s; } };
         window.dispatchEvent(new CustomEvent('shuyi-s2t-ready'));
         return true;
       } catch (e) { /* fall through */ }
